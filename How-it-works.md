@@ -21,7 +21,7 @@
 
 # School
 ![Screenshot 2022-09-22 145524](https://user-images.githubusercontent.com/112943652/191744962-44e4a195-15dd-4b18-8516-42272f0b25b3.png)
-![Screenshot 2022-09-22 150302](https://user-images.githubusercontent.com/112943652/191746168-690f67b8-4244-4893-8049-efe0e93b4782.png)
+![Screenshot 2022-09-23 093017](https://user-images.githubusercontent.com/112943652/191904467-de59812d-82f6-4660-84c9-d63af3f58793.png)
 ![Screenshot 2022-09-22 145716](https://user-images.githubusercontent.com/112943652/191745012-8dd0a3a8-d22d-43fe-b965-4926b7dc27df.png)
 
 
